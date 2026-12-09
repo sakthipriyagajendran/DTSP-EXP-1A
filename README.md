@@ -9,6 +9,7 @@
 PC installed with SCILAB. 
 
 # PROGRAM: 
+```
 // DISCRETE FOURIER TRANSFORM 
 
 clc; 
@@ -42,7 +43,7 @@ plot2d3(K1,angle);
 xlabel('frequency(Hz)'); 
 ylabel('Phase'); 
 title('Phase spectrum');
-
+```
 
 # OUTPUT: 
 <img width="1600" height="854" alt="image" src="https://github.com/user-attachments/assets/18ac3630-dae0-4050-b74f-d94a388b9145" />
